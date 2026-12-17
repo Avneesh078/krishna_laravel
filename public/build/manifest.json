@@ -1,0 +1,26 @@
+{
+  "resources/css/app.css": {
+    "file": "assets/app-Dv-fyqkF.css",
+    "src": "resources/css/app.css",
+    "isEntry": true,
+    "name": "app",
+    "names": [
+      "app.css"
+    ]
+  },
+  "resources/css/market.css": {
+    "file": "assets/market-Wo8i5Yzg.css",
+    "src": "resources/css/market.css",
+    "isEntry": true,
+    "name": "market",
+    "names": [
+      "market.css"
+    ]
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-Bn0HCh4L.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true
+  }
+}
