@@ -1,0 +1,11 @@
+/* The one LookOn logo (header, footer, sign-in pages, admin). Markup: components/logo.blade.php.
+   Imported by both app.css and market.css, so it looks the same on every page. */
+.brandmark { display: inline-flex; flex: none; align-items: center; gap: 10px; text-decoration: none; }
+.brandmark svg { flex: none; width: 44px; height: 44px; }
+.brandmark .bm-text { display: flex; flex-direction: column; gap: 5px; font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1; white-space: nowrap; }
+.brandmark .bm-name { color: #0b1f4b; font-size: 25px; font-weight: 800; letter-spacing: -0.035em; }
+.brandmark .bm-name span { color: #e59a00; }
+.brandmark .bm-by { color: #64748b; font-size: 10.5px; font-weight: 600; letter-spacing: 0.015em; }
+.brandmark.light .bm-name { color: #fff; }
+.brandmark.light .bm-name span { color: #fbc02d; }
+.brandmark.light .bm-by { color: #b6c2d9; }

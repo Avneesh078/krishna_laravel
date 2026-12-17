@@ -1,0 +1,38 @@
+[
+  {
+    "slug": "cameras",
+    "label": "CCTV Cameras",
+    "blurb": "Bullet and dome, HD and IP",
+    "image": "eyesera-5mp-bullet"
+  },
+  {
+    "slug": "power",
+    "label": "Power Supplies",
+    "blurb": "SMPS for 4 and 8 cameras",
+    "image": "dynexa-smps4"
+  },
+  {
+    "slug": "network",
+    "label": "PoE & Networking",
+    "blurb": "Switches and Wi-Fi adapters",
+    "image": "eyesera-poe4"
+  },
+  {
+    "slug": "cables",
+    "label": "Cables & Fittings",
+    "blurb": "DC leads and junction boxes",
+    "image": "dc-extension"
+  },
+  {
+    "slug": "computer",
+    "label": "Computer Accessories",
+    "blurb": "Mice, drives, toner and more",
+    "image": "zebronics-scoot-box"
+  },
+  {
+    "slug": "mobile",
+    "label": "Mobile Accessories",
+    "blurb": "Chargers, earphones and power banks",
+    "image": "boat-airdopes-141"
+  }
+]

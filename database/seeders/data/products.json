@@ -1,0 +1,1644 @@
+[
+  {
+    "slug": "eyesera-5mp-ip-bullet-camera",
+    "name": "Eyesera 5MP IP Bullet Camera",
+    "brand": "Eyesera",
+    "category": "cameras",
+    "price": 3200,
+    "summary": "Sharp 5MP outdoor camera powered over a single network cable, with night vision up to 30 m.",
+    "images": [
+      "eyesera-5mp-bullet",
+      "eyesera-5mp-bullet-features",
+      "eyesera-5mp-bullet-angle"
+    ],
+    "highlights": [
+      "5MP Ultra HD picture",
+      "Night vision up to 30 m",
+      "PoE support, one cable for power and data",
+      "IP67 weatherproof for outdoor use"
+    ],
+    "specs": [
+      [
+        "Resolution",
+        "5MP Ultra HD"
+      ],
+      [
+        "Night vision",
+        "Up to 30 m"
+      ],
+      [
+        "Power",
+        "PoE support"
+      ],
+      [
+        "Weatherproofing",
+        "IP67"
+      ],
+      [
+        "Smart features",
+        "Motion detection"
+      ],
+      [
+        "Compatibility",
+        "ONVIF"
+      ]
+    ],
+    "cameraType": "Bullet",
+    "connection": "IP",
+    "featured": true
+  },
+  {
+    "slug": "eyesera-5mp-ip-dome-camera",
+    "name": "Eyesera 5MP IP Dome Camera",
+    "brand": "Eyesera",
+    "category": "cameras",
+    "price": 3100,
+    "summary": "5MP Super HD dome for clear day and night views, boxed with its cable and mounting kit.",
+    "images": [
+      "eyesera-5mp-dome-box",
+      "eyesera-5mp-dome-photo"
+    ],
+    "highlights": [
+      "5MP Super HD picture",
+      "Infrared night vision",
+      "PoE support",
+      "Remote view on mobile or PC"
+    ],
+    "specs": [
+      [
+        "Resolution",
+        "5MP Super HD"
+      ],
+      [
+        "Night vision",
+        "IR"
+      ],
+      [
+        "Power",
+        "PoE support"
+      ],
+      [
+        "Weatherproofing",
+        "IP66"
+      ],
+      [
+        "Smart features",
+        "Motion detection"
+      ],
+      [
+        "Remote view",
+        "Mobile and PC"
+      ]
+    ],
+    "cameraType": "Dome",
+    "connection": "IP",
+    "featured": true
+  },
+  {
+    "slug": "eyesera-2-4mp-hd-bullet-camera",
+    "name": "Eyesera 2.4MP HD Bullet Camera",
+    "brand": "Eyesera",
+    "category": "cameras",
+    "price": 1450,
+    "summary": "A dependable everyday bullet camera for gates, parking and shop fronts.",
+    "images": [
+      "eyesera-24",
+      "eyesera-24-lifestyle",
+      "eyesera-24-features"
+    ],
+    "highlights": [
+      "2.4MP HD resolution",
+      "Day and night vision",
+      "IP66 weatherproof",
+      "Motion detection and remote viewing"
+    ],
+    "specs": [
+      [
+        "Resolution",
+        "2.4MP HD"
+      ],
+      [
+        "Vision",
+        "Day and night"
+      ],
+      [
+        "Weatherproofing",
+        "IP66"
+      ],
+      [
+        "Smart features",
+        "Motion detection"
+      ],
+      [
+        "Remote view",
+        "Supported"
+      ]
+    ],
+    "cameraType": "Bullet",
+    "connection": "HD",
+    "featured": true
+  },
+  {
+    "slug": "dynexa-dn-docam1-3mp-hd-camera",
+    "name": "Dynexa DN-DOCAM1 3MP HD Camera",
+    "brand": "Dynexa",
+    "category": "cameras",
+    "price": 1750,
+    "summary": "3MP bullet with a 110° wide view, so one camera covers more of the space.",
+    "images": [
+      "dynexa-3mp-a",
+      "dynexa-3mp-features",
+      "dynexa-3mp-b",
+      "dynexa-3mp-c",
+      "dynexa-3mp-desk"
+    ],
+    "highlights": [
+      "3MP HD resolution",
+      "110° wide-angle view",
+      "IP66 weatherproof",
+      "Night vision optional"
+    ],
+    "specs": [
+      [
+        "Model",
+        "DN-DOCAM1"
+      ],
+      [
+        "Resolution",
+        "3MP HD"
+      ],
+      [
+        "View",
+        "110° wide angle"
+      ],
+      [
+        "Weatherproofing",
+        "IP66"
+      ],
+      [
+        "Night vision",
+        "Optional"
+      ]
+    ],
+    "cameraType": "Bullet",
+    "connection": "HD",
+    "featured": true
+  },
+  {
+    "slug": "dynexa-indoor-hd-dome-camera",
+    "name": "Dynexa Indoor HD Dome Camera",
+    "brand": "Dynexa",
+    "category": "cameras",
+    "price": 1400,
+    "summary": "Compact ceiling dome with a clear picture for offices, shops and homes.",
+    "images": [
+      "dynexa-indoor-dome-views",
+      "dome-table",
+      "dome-feature-grid",
+      "dome-night-vision",
+      "dome-wide-angle",
+      "dome-weatherproof",
+      "dome-installation"
+    ],
+    "highlights": [
+      "HD video quality",
+      "Night vision, 20 to 30 m IR distance",
+      "Wide-angle view, 90°",
+      "Plug-and-play installation"
+    ],
+    "specs": [
+      [
+        "Picture",
+        "HD"
+      ],
+      [
+        "Night vision",
+        "IR, 20 to 30 m"
+      ],
+      [
+        "View",
+        "90° wide angle"
+      ],
+      [
+        "Installation",
+        "Plug and play"
+      ],
+      [
+        "Suitable for",
+        "Home, office, shop, warehouse"
+      ]
+    ],
+    "cameraType": "Dome",
+    "connection": "HD",
+    "featured": true
+  },
+  {
+    "slug": "dynexa-wired-ip-indoor-dome-camera",
+    "name": "Dynexa Wired IP Indoor Dome Camera",
+    "brand": "Dynexa",
+    "category": "cameras",
+    "price": 2800,
+    "summary": "Wired IP dome with a 3.6 mm lens and up to 5MP customizable resolution.",
+    "images": [
+      "dynexa-ip-dome"
+    ],
+    "highlights": [
+      "Up to 5MP customizable resolution",
+      "3.6 mm fixed lens",
+      "Day/night with IR cut filter",
+      "Wired IP connection"
+    ],
+    "specs": [
+      [
+        "Resolution",
+        "Up to 5MP (customizable)"
+      ],
+      [
+        "Lens",
+        "3.6 mm fixed"
+      ],
+      [
+        "Connection",
+        "Wired IP"
+      ],
+      [
+        "Vision",
+        "Day/night, IR cut filter"
+      ],
+      [
+        "Use",
+        "Indoor"
+      ]
+    ],
+    "cameraType": "Dome",
+    "connection": "IP",
+    "featured": true
+  },
+  {
+    "slug": "dynexa-cctv-bullet-hd-camera",
+    "name": "Dynexa CCTV Bullet HD Camera",
+    "brand": "Dynexa",
+    "category": "cameras",
+    "price": 1500,
+    "summary": "A slim outdoor bullet for homes, offices and shops, with built-in LEDs.",
+    "images": [
+      "dynexa-twin-bullet"
+    ],
+    "highlights": [
+      "HD picture",
+      "Bullet design for outdoor use",
+      "Day and night monitoring",
+      "Suits home, office and shop"
+    ],
+    "specs": [
+      [
+        "Picture",
+        "HD"
+      ],
+      [
+        "Design",
+        "Bullet"
+      ],
+      [
+        "Use",
+        "Outdoor"
+      ],
+      [
+        "Suitable for",
+        "Home, office, shop"
+      ]
+    ],
+    "video": "dynexa-bullet",
+    "cameraType": "Bullet",
+    "connection": "HD"
+  },
+  {
+    "slug": "dynexa-hd-bullet-camera",
+    "name": "Dynexa HD Bullet Camera",
+    "brand": "Dynexa",
+    "category": "cameras",
+    "price": 1550,
+    "summary": "Solid bullet body with a sun shade over the lens and an adjustable wall bracket.",
+    "images": [
+      "dynexa-bullet-desk-a",
+      "dynexa-bullet-desk-b"
+    ],
+    "highlights": [
+      "Bullet body with lens shade",
+      "Adjustable wall bracket",
+      "Ask us for resolution options"
+    ],
+    "specs": [
+      [
+        "Design",
+        "Bullet"
+      ],
+      [
+        "Mounting",
+        "Adjustable wall bracket"
+      ]
+    ],
+    "cameraType": "Bullet",
+    "connection": "HD"
+  },
+  {
+    "slug": "dynexa-twin-led-dome-camera",
+    "name": "Dynexa Twin-LED Dome Camera",
+    "brand": "Dynexa",
+    "category": "cameras",
+    "price": 1300,
+    "summary": "Clean white dome with twin LEDs for rooms, counters and corridors.",
+    "images": [
+      "dynexa-twin-dome"
+    ],
+    "highlights": [
+      "Twin LEDs",
+      "Compact dome body",
+      "Ask us for resolution options"
+    ],
+    "specs": [
+      [
+        "Design",
+        "Dome"
+      ],
+      [
+        "Lighting",
+        "Twin LED"
+      ]
+    ],
+    "cameraType": "Dome",
+    "connection": "HD"
+  },
+  {
+    "slug": "eyesera-twin-led-dome-camera",
+    "name": "Eyesera Twin-LED Dome Camera",
+    "brand": "Eyesera",
+    "category": "cameras",
+    "price": 1350,
+    "summary": "Eyesera dome with twin LEDs and a compact body.",
+    "images": [
+      "eyesera-twin-dome"
+    ],
+    "highlights": [
+      "Twin LEDs",
+      "Compact dome body",
+      "Ask us for resolution options"
+    ],
+    "specs": [
+      [
+        "Design",
+        "Dome"
+      ],
+      [
+        "Lighting",
+        "Twin LED"
+      ]
+    ],
+    "cameraType": "Dome",
+    "connection": "HD"
+  },
+  {
+    "slug": "eyesera-ir-dome-camera",
+    "name": "Eyesera IR Dome Camera",
+    "brand": "Eyesera",
+    "category": "cameras",
+    "price": 1150,
+    "summary": "Budget-friendly dome with a full ring of IR LEDs.",
+    "images": [
+      "eyesera-ir-dome"
+    ],
+    "highlights": [
+      "IR LED ring",
+      "Compact dome body",
+      "Ask us for resolution options"
+    ],
+    "specs": [
+      [
+        "Design",
+        "Dome"
+      ],
+      [
+        "Lighting",
+        "IR LED ring"
+      ]
+    ],
+    "cameraType": "Dome",
+    "connection": "HD"
+  },
+  {
+    "slug": "hd-turret-dome-camera",
+    "name": "HD Turret Dome Camera",
+    "brand": "Other brands",
+    "category": "cameras",
+    "price": 1200,
+    "summary": "Compact turret dome in a white body, easy to fit on a wall or ceiling.",
+    "images": [
+      "turret-a",
+      "turret-b"
+    ],
+    "highlights": [
+      "Turret dome body",
+      "Wall or ceiling fitting",
+      "Ask us for resolution options"
+    ],
+    "specs": [
+      [
+        "Design",
+        "Turret dome"
+      ]
+    ],
+    "cameraType": "Dome",
+    "connection": "HD"
+  },
+  {
+    "slug": "dynexa-cctv-smps-4ch",
+    "name": "Dynexa CCTV SMPS 4CH (12V 5A)",
+    "brand": "Dynexa",
+    "category": "power",
+    "price": 450,
+    "summary": "Stable 12V power for up to 4 cameras in a durable metal body.",
+    "images": [
+      "dynexa-smps4",
+      "dynexa-smps4-banner",
+      "dynexa-smps4-views"
+    ],
+    "highlights": [
+      "12V DC, 5A total output",
+      "4 output channels, 1A max each",
+      "Overload and short-circuit protection",
+      "Built-in ventilation and metal body"
+    ],
+    "specs": [
+      [
+        "Output",
+        "DC 12V, 5A total"
+      ],
+      [
+        "Channels",
+        "4 (1A max each)"
+      ],
+      [
+        "Input",
+        "AC 100-240V, 50/60Hz"
+      ],
+      [
+        "Protection",
+        "Overload, short circuit"
+      ],
+      [
+        "Body",
+        "Metal, ventilated"
+      ]
+    ],
+    "video": "dynexa-smps-4ch",
+    "featured": true
+  },
+  {
+    "slug": "dynexa-cctv-smps-8ch",
+    "name": "Dynexa CCTV SMPS 8CH",
+    "brand": "Dynexa",
+    "category": "power",
+    "price": 750,
+    "summary": "Eight independent channels in a compact, heavy-duty black case.",
+    "images": [
+      "dynexa-smps8",
+      "dynexa-smps8-features",
+      "dynexa-smps8-strip"
+    ],
+    "highlights": [
+      "Powers up to 8 CCTV cameras",
+      "8 independent channels",
+      "Overload protection",
+      "Wide input voltage range"
+    ],
+    "specs": [
+      [
+        "Channels",
+        "8 independent"
+      ],
+      [
+        "Protection",
+        "Overload"
+      ],
+      [
+        "Cooling",
+        "Ventilation design"
+      ],
+      [
+        "Body",
+        "Durable metal"
+      ],
+      [
+        "Suitable for",
+        "Home, office, commercial"
+      ]
+    ]
+  },
+  {
+    "slug": "dynexa-8-channel-cctv-power-supply-box",
+    "name": "Dynexa 8 Channel CCTV Power Supply Box",
+    "brand": "Dynexa",
+    "category": "power",
+    "price": 1250,
+    "summary": "Metal enclosure with individually fused channels, for tidy 8-camera installs.",
+    "images": [
+      "dynexa-power-box"
+    ],
+    "highlights": [
+      "8 × 1A max at DC 12V",
+      "8A total load (max)",
+      "Overload and short-circuit protection",
+      "Channel status LEDs"
+    ],
+    "specs": [
+      [
+        "Output",
+        "DC 12V, 8 × 1A (max)"
+      ],
+      [
+        "Total load",
+        "8A (max)"
+      ],
+      [
+        "Input",
+        "AC 100-240V, 50/60Hz"
+      ],
+      [
+        "Protection",
+        "Overload, short circuit"
+      ]
+    ]
+  },
+  {
+    "slug": "dynexa-8-channel-power-supply-terminal",
+    "name": "Dynexa 8 Channel Power Supply (Terminal Block)",
+    "brand": "Dynexa",
+    "category": "power",
+    "price": 850,
+    "summary": "Wall-mount 8-channel supply with a green terminal block and power cord.",
+    "images": [
+      "dynexa-terminal-psu",
+      "terminal-psu-white"
+    ],
+    "highlights": [
+      "8 channel output",
+      "Green terminal block",
+      "Supplied with power cord"
+    ],
+    "specs": [
+      [
+        "Channels",
+        "8"
+      ],
+      [
+        "Terminals",
+        "Screw terminal block"
+      ]
+    ]
+  },
+  {
+    "slug": "multy-byte-8-channel-power-supply",
+    "name": "Multy Byte 8 Channel Power Supply",
+    "brand": "Multy Byte",
+    "category": "power",
+    "price": 900,
+    "summary": "Made in India 8-channel supply with a cable compensation switch for long runs.",
+    "images": [
+      "multybyte-8ch",
+      "multybyte-8ch-rear"
+    ],
+    "highlights": [
+      "8 channel, DC 12V 1A per channel",
+      "Cable compensation: Normal, Long, Ex-Long",
+      "Wide input, AC 110-285V",
+      "Made in India"
+    ],
+    "specs": [
+      [
+        "Model",
+        "No. 08"
+      ],
+      [
+        "Output",
+        "12V DC, 1A per channel"
+      ],
+      [
+        "Input",
+        "AC 110-285V, 0.5A, 47-63Hz"
+      ],
+      [
+        "Compensation",
+        "Normal, Long, Ex-Long"
+      ],
+      [
+        "Origin",
+        "Made in India"
+      ]
+    ],
+    "video": "8ch-power-supply"
+  },
+  {
+    "slug": "eyesera-8-plus-2-port-poe-switch",
+    "name": "Eyesera 8+2 Port PoE Switch",
+    "brand": "Eyesera",
+    "category": "network",
+    "price": 3900,
+    "summary": "Run up to 8 IP cameras from one switch, with 2 uplink ports for your NVR and network.",
+    "images": [
+      "eyesera-poe8",
+      "eyesera-poe8-features",
+      "eyesera-poe8-details"
+    ],
+    "highlights": [
+      "8 PoE ports + 2 uplink ports",
+      "10/100 Mbps Fast Ethernet",
+      "802.3af/at PoE",
+      "Box includes power cable and mounting brackets"
+    ],
+    "specs": [
+      [
+        "Ports",
+        "8 PoE + 2 uplink"
+      ],
+      [
+        "Speed",
+        "10/100 Mbps"
+      ],
+      [
+        "PoE standard",
+        "802.3af/at"
+      ],
+      [
+        "Input",
+        "AC 100-240V"
+      ],
+      [
+        "Size",
+        "24.0 × 10.0 × 2.7 cm"
+      ],
+      [
+        "In the box",
+        "Switch, power cable, brackets, manual"
+      ]
+    ],
+    "featured": true
+  },
+  {
+    "slug": "eyesera-4-plus-2-port-poe-switch",
+    "name": "Eyesera 4+2 Port PoE Switch",
+    "brand": "Eyesera",
+    "category": "network",
+    "price": 2400,
+    "summary": "The simple way to power and connect up to 4 IP cameras.",
+    "images": [
+      "eyesera-poe4",
+      "eyesera-poe4-views"
+    ],
+    "highlights": [
+      "4 PoE ports + 2 uplink ports",
+      "PWR, PoE and Link/Act LEDs",
+      "Compact metal body"
+    ],
+    "specs": [
+      [
+        "Model",
+        "ES-4P-POE-004"
+      ],
+      [
+        "Ports",
+        "4 PoE + 2 uplink"
+      ],
+      [
+        "Indicators",
+        "PWR, PoE, Link/Act"
+      ]
+    ]
+  },
+  {
+    "slug": "dynexa-4-port-gigabit-ai-poe-switch",
+    "name": "Dynexa 4 Port Gigabit AI PoE Switch",
+    "brand": "Dynexa",
+    "category": "network",
+    "price": 3200,
+    "summary": "Gigabit PoE switch with smart power management and low power use.",
+    "images": [
+      "dynexa-poe4"
+    ],
+    "highlights": [
+      "4 PoE ports",
+      "10/100/1000 Mbps gigabit",
+      "AI PoE power management",
+      "Energy efficient"
+    ],
+    "specs": [
+      [
+        "Ports",
+        "4 PoE"
+      ],
+      [
+        "Speed",
+        "10/100/1000 Mbps"
+      ],
+      [
+        "Power management",
+        "AI PoE"
+      ]
+    ]
+  },
+  {
+    "slug": "wifi-nano-adapter-300mbps",
+    "name": "Wi-Fi Nano Adapter 300 Mbps",
+    "brand": "Other brands",
+    "category": "network",
+    "price": 350,
+    "summary": "Ultra-compact USB dongle that adds Wi-Fi to a desktop or laptop.",
+    "images": [
+      "wifi-nano-300"
+    ],
+    "highlights": [
+      "Up to 300 Mbps wireless speed",
+      "2.4 GHz band",
+      "Windows compatible",
+      "About 18 mm long"
+    ],
+    "specs": [
+      [
+        "Speed",
+        "Up to 300 Mbps"
+      ],
+      [
+        "Frequency",
+        "2.4 GHz"
+      ],
+      [
+        "Compatibility",
+        "Windows"
+      ],
+      [
+        "Size",
+        "About 18 mm"
+      ]
+    ]
+  },
+  {
+    "slug": "usb-nano-wifi-adapter",
+    "name": "USB Nano Wi-Fi Adapter",
+    "brand": "Other brands",
+    "category": "network",
+    "price": 250,
+    "summary": "Small USB Wi-Fi dongle that is easy to carry and use.",
+    "images": [
+      "usb-nano-adapter"
+    ],
+    "highlights": [
+      "Compact design",
+      "USB connector",
+      "Easy to carry and use"
+    ],
+    "specs": [
+      [
+        "Type",
+        "USB Wi-Fi dongle"
+      ],
+      [
+        "Design",
+        "Compact nano size"
+      ]
+    ],
+    "video": "usb-nano-adapter"
+  },
+  {
+    "slug": "dynexa-dc-power-connection-cable",
+    "name": "Dynexa DC Power Connection Cable",
+    "brand": "Dynexa",
+    "category": "cables",
+    "price": 20,
+    "summary": "Short copper pigtail that connects a camera to your power supply.",
+    "images": [
+      "dc-pigtail-a",
+      "dc-pigtail-specs",
+      "dc-pigtail-b"
+    ],
+    "highlights": [
+      "5.5 × 2.1 mm DC connector",
+      "2-core red and black copper wire",
+      "Flexible white PVC jacket",
+      "For CCTV, DVR and NVR devices"
+    ],
+    "specs": [
+      [
+        "Connector",
+        "DC 5.5 × 2.1 mm"
+      ],
+      [
+        "Wire",
+        "2 core (red and black)"
+      ],
+      [
+        "Length",
+        "Approx. 15 to 20 cm"
+      ],
+      [
+        "Material",
+        "Pure copper wire"
+      ],
+      [
+        "Jacket",
+        "White PVC"
+      ],
+      [
+        "Voltage",
+        "12V DC typical"
+      ]
+    ]
+  },
+  {
+    "slug": "dc-male-female-connector-pair",
+    "name": "DC Male & Female Connector Pair",
+    "brand": "Other brands",
+    "category": "cables",
+    "price": 30,
+    "summary": "Red and black pigtails with DC male and female plugs.",
+    "images": [
+      "dc-pair"
+    ],
+    "highlights": [
+      "Male and female DC plugs",
+      "Red and black wires"
+    ],
+    "specs": [
+      [
+        "Contents",
+        "1 male and 1 female lead"
+      ]
+    ]
+  },
+  {
+    "slug": "dc-male-to-female-extension-cable",
+    "name": "DC Male to Female Extension Cable",
+    "brand": "Other brands",
+    "category": "cables",
+    "price": 180,
+    "summary": "Extend camera power when the supply sits further away.",
+    "images": [
+      "dc-extension",
+      "dc-extension-coil",
+      "dc-extension-closeup",
+      "dc-extension-dims",
+      "dc-extension-diagram"
+    ],
+    "highlights": [
+      "5.5 mm outer, 2.1 mm inner",
+      "Male to female connectors",
+      "Black jacket"
+    ],
+    "specs": [
+      [
+        "Connector",
+        "5.5 × 2.1 mm"
+      ],
+      [
+        "Type",
+        "Male to female"
+      ]
+    ]
+  },
+  {
+    "slug": "cctv-junction-box",
+    "name": "CCTV Junction Box",
+    "brand": "Other brands",
+    "category": "cables",
+    "price": 60,
+    "summary": "Keeps camera joints tidy and covered at the mounting point.",
+    "images": [
+      "junction-box"
+    ],
+    "highlights": [
+      "Square white body",
+      "Screw-fit corners",
+      "Keeps cable joints covered"
+    ],
+    "specs": [
+      [
+        "Colour",
+        "White"
+      ],
+      [
+        "Use",
+        "Camera cable joints"
+      ]
+    ]
+  },
+  {
+    "slug": "zebronics-scoot-wired-mouse",
+    "name": "Zebronics Scoot Wired Mouse",
+    "brand": "Zebronics",
+    "category": "computer",
+    "price": 249,
+    "summary": "Plug-and-play USB mouse with a comfortable shape for long hours.",
+    "images": [
+      "zebronics-scoot-box",
+      "zebronics-scoot-banner"
+    ],
+    "highlights": [
+      "USB plug and play",
+      "1200 DPI optical sensor",
+      "3 buttons",
+      "Windows and Mac compatible"
+    ],
+    "specs": [
+      [
+        "Interface",
+        "USB"
+      ],
+      [
+        "Sensor",
+        "1200 DPI optical"
+      ],
+      [
+        "Buttons",
+        "3 (left, right, scroll)"
+      ],
+      [
+        "Compatibility",
+        "Windows, Mac"
+      ]
+    ],
+    "video": "zebronics-scoot"
+  },
+  {
+    "slug": "hp-m10-wired-mouse",
+    "name": "HP M10 Wired Mouse",
+    "brand": "HP",
+    "category": "computer",
+    "price": 399,
+    "summary": "Simple, reliable everyday mouse for laptop and desktop.",
+    "images": [
+      "hp-m10"
+    ],
+    "highlights": [
+      "USB plug and play",
+      "1000 DPI optical sensor",
+      "For laptop and desktop",
+      "Lightweight and portable"
+    ],
+    "specs": [
+      [
+        "Interface",
+        "USB"
+      ],
+      [
+        "Sensor",
+        "1000 DPI optical"
+      ],
+      [
+        "Works with",
+        "Laptop, desktop"
+      ]
+    ],
+    "video": "hp-m10-mouse"
+  },
+  {
+    "slug": "logitech-studio-series-mouse-pad",
+    "name": "Logitech Studio Series Mouse Pad",
+    "brand": "Logitech",
+    "category": "computer",
+    "price": 149,
+    "summary": "Smooth tracking surface with stitched edges and a non-slip base.",
+    "images": [
+      "logitech-pad",
+      "logitech-pad-banner"
+    ],
+    "highlights": [
+      "Smooth tracking",
+      "Durable stitched edges",
+      "Non-slip rubber base"
+    ],
+    "specs": [
+      [
+        "Surface",
+        "Smooth tracking"
+      ],
+      [
+        "Edges",
+        "Stitched"
+      ],
+      [
+        "Base",
+        "Non-slip rubber"
+      ]
+    ]
+  },
+  {
+    "slug": "consistent-64gb-usb-2-flash-drive",
+    "name": "Consistent 64GB USB 2.0 Flash Drive",
+    "brand": "Consistent",
+    "category": "computer",
+    "price": 549,
+    "summary": "Metal-body 64GB drive with a 5-year warranty printed on the pack.",
+    "images": [
+      "consistent-64"
+    ],
+    "highlights": [
+      "64GB capacity",
+      "USB 2.0",
+      "Metal body",
+      "5-year warranty on pack"
+    ],
+    "specs": [
+      [
+        "Capacity",
+        "64GB"
+      ],
+      [
+        "Interface",
+        "USB 2.0"
+      ],
+      [
+        "Warranty",
+        "5 years (as on pack)"
+      ]
+    ]
+  },
+  {
+    "slug": "consistent-32gb-usb-3-flash-drive",
+    "name": "Consistent 32GB USB 3.0 Flash Drive",
+    "brand": "Consistent",
+    "category": "computer",
+    "price": 399,
+    "summary": "Slim metal USB 3.0 drive with a keyring loop.",
+    "images": [
+      "consistent-32-a",
+      "consistent-32-b"
+    ],
+    "highlights": [
+      "32GB capacity",
+      "USB 3.0",
+      "Metal body with keyring loop"
+    ],
+    "specs": [
+      [
+        "Capacity",
+        "32GB"
+      ],
+      [
+        "Interface",
+        "USB 3.0"
+      ]
+    ]
+  },
+  {
+    "slug": "zebronics-laser-toner-cartridge",
+    "name": "Zebronics Laser Toner Cartridge",
+    "brand": "Zebronics",
+    "category": "computer",
+    "price": 850,
+    "summary": "Laser printer toner. Tell us your printer model and we will confirm the fit.",
+    "images": [
+      "zebronics-toner"
+    ],
+    "highlights": [
+      "Laser toner cartridge",
+      "Share your printer model to confirm fit"
+    ],
+    "specs": [
+      [
+        "Type",
+        "Laser toner cartridge"
+      ]
+    ]
+  },
+  {
+    "slug": "samsung-25w-type-c-fast-charger",
+    "name": "Samsung 25W Type-C Fast Charger",
+    "brand": "Samsung",
+    "category": "mobile",
+    "price": 1099,
+    "mrp": 1699,
+    "hsn": "8504",
+    "summary": "Genuine Samsung 25W Super Fast Charging adapter with a USB-C port for Galaxy and other USB-C phones.",
+    "images": [
+      "samsung-25w-charger"
+    ],
+    "highlights": [
+      "25W Super Fast Charging",
+      "USB-C port (PD 3.0 PPS)",
+      "Works with most USB-C phones",
+      "Cable sold separately"
+    ],
+    "specs": [
+      [
+        "Output",
+        "25W"
+      ],
+      [
+        "Port",
+        "USB Type-C"
+      ],
+      [
+        "Standard",
+        "USB PD 3.0 PPS"
+      ],
+      [
+        "Plug",
+        "Indian 2-pin"
+      ],
+      [
+        "Cable",
+        "Not included"
+      ]
+    ],
+    "featured": true
+  },
+  {
+    "slug": "xiaomi-33w-charger-with-type-c-cable",
+    "name": "Xiaomi 33W Charger with Type-C Cable",
+    "brand": "Xiaomi",
+    "category": "mobile",
+    "price": 799,
+    "mrp": 1499,
+    "hsn": "8504",
+    "summary": "Fast 33W charger combo with a 1 m Type-C cable, made for Redmi, Xiaomi and POCO phones.",
+    "images": [
+      "xiaomi-33w-combo"
+    ],
+    "highlights": [
+      "33W fast charging",
+      "Type-C cable included",
+      "Backward compatible with 18W / 10W phones",
+      "Safe-charging protection"
+    ],
+    "specs": [
+      [
+        "Output",
+        "33W max"
+      ],
+      [
+        "Port",
+        "USB-A"
+      ],
+      [
+        "Cable",
+        "USB-A to Type-C, 1 m"
+      ],
+      [
+        "Plug",
+        "Indian 2-pin"
+      ]
+    ]
+  },
+  {
+    "slug": "boat-type-c-fast-charging-cable",
+    "name": "boAt Type-C Fast Charging Cable (1.5 m)",
+    "brand": "boAt",
+    "category": "mobile",
+    "price": 249,
+    "mrp": 499,
+    "hsn": "8544",
+    "summary": "Braided USB-A to Type-C cable for fast charging and data sync, long enough to use while charging.",
+    "images": [
+      "boat-type-c-cable"
+    ],
+    "highlights": [
+      "Fast charging support",
+      "Data sync up to 480 Mbps",
+      "Tough braided build",
+      "1.5 m length"
+    ],
+    "specs": [
+      [
+        "Connectors",
+        "USB-A to Type-C"
+      ],
+      [
+        "Length",
+        "1.5 m"
+      ],
+      [
+        "Current",
+        "Up to 3A"
+      ],
+      [
+        "Build",
+        "Nylon braided"
+      ]
+    ]
+  },
+  {
+    "slug": "portronics-konnect-lightning-cable",
+    "name": "Portronics Konnect Lightning Cable for iPhone (1 m)",
+    "brand": "Portronics",
+    "category": "mobile",
+    "price": 299,
+    "mrp": 599,
+    "hsn": "8544",
+    "summary": "USB-A to Lightning charge and sync cable for iPhone and iPad.",
+    "images": [
+      "portronics-lightning-cable"
+    ],
+    "highlights": [
+      "Charges iPhone and iPad",
+      "Charge and data sync",
+      "Strong connector joints",
+      "1 m length"
+    ],
+    "specs": [
+      [
+        "Connectors",
+        "USB-A to Lightning"
+      ],
+      [
+        "Length",
+        "1 m"
+      ],
+      [
+        "Current",
+        "Up to 2.4A"
+      ],
+      [
+        "Works with",
+        "iPhone 5 to iPhone 14, iPad"
+      ]
+    ]
+  },
+  {
+    "slug": "ambrane-38w-dual-port-car-charger",
+    "name": "Ambrane 38W Dual Port Car Charger",
+    "brand": "Ambrane",
+    "category": "mobile",
+    "price": 449,
+    "mrp": 999,
+    "hsn": "8504",
+    "summary": "Charge two phones in the car at once, with a fast USB-C port and a USB-A port.",
+    "images": [
+      "ambrane-car-charger"
+    ],
+    "highlights": [
+      "Two ports: USB-C + USB-A",
+      "Fast charging on USB-C",
+      "Fits all car 12V sockets",
+      "Overcharge and short-circuit protection"
+    ],
+    "specs": [
+      [
+        "Total output",
+        "38W"
+      ],
+      [
+        "Ports",
+        "1 × USB-C, 1 × USB-A"
+      ],
+      [
+        "Input",
+        "12–24V car socket"
+      ],
+      [
+        "Cable",
+        "Not included"
+      ]
+    ]
+  },
+  {
+    "slug": "boat-airdopes-141-tws-earbuds",
+    "name": "boAt Airdopes 141 TWS Earbuds",
+    "brand": "boAt",
+    "category": "mobile",
+    "price": 1199,
+    "mrp": 4490,
+    "hsn": "8518",
+    "summary": "True wireless earbuds with up to 42 hours of playback, low-latency mode for games and quick charging.",
+    "images": [
+      "boat-airdopes-141"
+    ],
+    "highlights": [
+      "Up to 42 h total playback",
+      "Low-latency BEAST mode for gaming",
+      "ENx tech for clear calls",
+      "IPX4 sweat and splash resistant"
+    ],
+    "specs": [
+      [
+        "Type",
+        "True wireless earbuds"
+      ],
+      [
+        "Bluetooth",
+        "v5.1"
+      ],
+      [
+        "Driver",
+        "8 mm"
+      ],
+      [
+        "Playback",
+        "Up to 42 h with case"
+      ],
+      [
+        "Water resistance",
+        "IPX4"
+      ],
+      [
+        "Charging",
+        "Type-C"
+      ]
+    ],
+    "featured": true
+  },
+  {
+    "slug": "realme-buds-wireless-3-neckband-earphones",
+    "name": "realme Buds Wireless 3 Neckband Earphones",
+    "brand": "realme",
+    "category": "mobile",
+    "price": 1599,
+    "mrp": 2999,
+    "hsn": "8518",
+    "summary": "Neckband earphones with active noise cancellation, long battery life and dual-device connection.",
+    "images": [
+      "realme-buds-wireless-3"
+    ],
+    "highlights": [
+      "Active noise cancellation",
+      "Up to 40 h playback",
+      "Dual-device connection",
+      "Fast charging"
+    ],
+    "specs": [
+      [
+        "Type",
+        "Neckband"
+      ],
+      [
+        "Bluetooth",
+        "v5.3"
+      ],
+      [
+        "Driver",
+        "13.6 mm"
+      ],
+      [
+        "Playback",
+        "Up to 40 h"
+      ],
+      [
+        "Charging",
+        "Type-C"
+      ]
+    ]
+  },
+  {
+    "slug": "boat-rockerz-255-pro-neckband",
+    "name": "boAt Rockerz 255 Pro+ Neckband",
+    "brand": "boAt",
+    "category": "mobile",
+    "price": 1299,
+    "mrp": 3990,
+    "hsn": "8518",
+    "summary": "Popular neckband with very long battery, quick charge and magnetic earbuds.",
+    "images": [
+      "boat-rockerz-255"
+    ],
+    "highlights": [
+      "Very long battery life",
+      "10 min charge = hours of music",
+      "Magnetic earbuds",
+      "IPX7 water resistance"
+    ],
+    "specs": [
+      [
+        "Type",
+        "Neckband"
+      ],
+      [
+        "Driver",
+        "10 mm"
+      ],
+      [
+        "Water resistance",
+        "IPX7"
+      ],
+      [
+        "Charging",
+        "Type-C"
+      ]
+    ]
+  },
+  {
+    "slug": "boat-bassheads-100-wired-earphones",
+    "name": "boAt Bassheads 100 Wired Earphones",
+    "brand": "boAt",
+    "category": "mobile",
+    "price": 349,
+    "mrp": 999,
+    "hsn": "8518",
+    "summary": "Everyday wired earphones with punchy bass and an in-line mic for calls.",
+    "images": [
+      "boat-bassheads-100"
+    ],
+    "highlights": [
+      "Extra bass sound",
+      "In-line mic for calls",
+      "Tangle-resistant cable",
+      "3.5 mm jack"
+    ],
+    "specs": [
+      [
+        "Type",
+        "Wired in-ear"
+      ],
+      [
+        "Driver",
+        "10 mm"
+      ],
+      [
+        "Jack",
+        "3.5 mm"
+      ],
+      [
+        "Mic",
+        "Yes, in-line"
+      ]
+    ]
+  },
+  {
+    "slug": "jbl-c100si-wired-earphones",
+    "name": "JBL C100SI Wired Earphones",
+    "brand": "JBL",
+    "category": "mobile",
+    "price": 599,
+    "mrp": 1299,
+    "hsn": "8518",
+    "summary": "JBL sound with deep bass, a one-button remote and mic.",
+    "images": [
+      "jbl-c100si"
+    ],
+    "highlights": [
+      "JBL Pure Bass sound",
+      "One-button remote with mic",
+      "Lightweight and comfortable",
+      "3.5 mm jack"
+    ],
+    "specs": [
+      [
+        "Type",
+        "Wired in-ear"
+      ],
+      [
+        "Driver",
+        "9 mm"
+      ],
+      [
+        "Jack",
+        "3.5 mm"
+      ],
+      [
+        "Mic",
+        "Yes, one-button remote"
+      ]
+    ]
+  },
+  {
+    "slug": "xiaomi-10000mah-22-5w-power-bank",
+    "name": "Xiaomi 10000mAh 22.5W Power Bank",
+    "brand": "Xiaomi",
+    "category": "mobile",
+    "price": 1299,
+    "mrp": 2199,
+    "hsn": "8507",
+    "summary": "Slim 10000mAh power bank with 22.5W fast charging and two-way Type-C.",
+    "images": [
+      "xiaomi-10000-power-bank"
+    ],
+    "highlights": [
+      "10000mAh capacity",
+      "22.5W fast charging",
+      "Charge two devices at once",
+      "Multi-layer circuit protection"
+    ],
+    "specs": [
+      [
+        "Capacity",
+        "10000mAh"
+      ],
+      [
+        "Output",
+        "22.5W max"
+      ],
+      [
+        "Ports",
+        "USB-A × 2, Type-C (in/out)"
+      ],
+      [
+        "Input",
+        "Type-C, Micro-USB"
+      ]
+    ],
+    "featured": true
+  },
+  {
+    "slug": "ambrane-20000mah-20w-power-bank",
+    "name": "Ambrane 20000mAh 20W Power Bank",
+    "brand": "Ambrane",
+    "category": "mobile",
+    "price": 1499,
+    "mrp": 2999,
+    "hsn": "8507",
+    "summary": "Big 20000mAh power bank that charges a phone several times, with 20W fast output.",
+    "images": [
+      "ambrane-20000-power-bank"
+    ],
+    "highlights": [
+      "20000mAh capacity",
+      "20W fast charging",
+      "Type-C and USB-A outputs",
+      "LED battery indicator"
+    ],
+    "specs": [
+      [
+        "Capacity",
+        "20000mAh"
+      ],
+      [
+        "Output",
+        "20W max"
+      ],
+      [
+        "Ports",
+        "Type-C (in/out), USB-A"
+      ],
+      [
+        "Indicator",
+        "4 LEDs"
+      ]
+    ]
+  },
+  {
+    "slug": "9h-edge-to-edge-tempered-glass",
+    "name": "9H Edge-to-Edge Tempered Glass",
+    "brand": "Generic",
+    "category": "mobile",
+    "price": 149,
+    "mrp": 499,
+    "hsn": "7007",
+    "summary": "Full-cover 9H tempered glass for your phone model, fitted free at the shop.",
+    "images": [
+      "tempered-glass-9h"
+    ],
+    "highlights": [
+      "9H hardness",
+      "Edge-to-edge cover",
+      "Bubble-free fitting at the shop",
+      "Tell us your phone model"
+    ],
+    "specs": [
+      [
+        "Hardness",
+        "9H"
+      ],
+      [
+        "Coverage",
+        "Full screen, edge to edge"
+      ],
+      [
+        "Models",
+        "Most Android phones and iPhones"
+      ],
+      [
+        "Fitting",
+        "Free at the shop"
+      ]
+    ]
+  },
+  {
+    "slug": "soft-silicone-back-cover",
+    "name": "Soft Silicone Back Cover",
+    "brand": "Generic",
+    "category": "mobile",
+    "price": 199,
+    "mrp": 499,
+    "hsn": "3926",
+    "summary": "Soft, grippy silicone back cover with camera protection, in many colours.",
+    "images": [
+      "silicone-back-cover"
+    ],
+    "highlights": [
+      "Soft-touch silicone",
+      "Raised edge protects the camera",
+      "Many colours",
+      "Tell us your phone model"
+    ],
+    "specs": [
+      [
+        "Material",
+        "Silicone"
+      ],
+      [
+        "Protection",
+        "Raised camera and screen edge"
+      ],
+      [
+        "Models",
+        "Most Android phones and iPhones"
+      ]
+    ]
+  }
+]
